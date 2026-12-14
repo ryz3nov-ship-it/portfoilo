@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Иван — веб-разработчик: сайты, боты, мини-аппы</title>
+<meta name="claude:search" content="Портфолио Ивана, веб-разработчика: сайты для бизнеса, боты для Telegram и MAX, мини-аппы для Telegram. Примеры работ с превью и ссылкой на живой сайт, портрет автора, контакты в Telegram, WhatsApp и MAX. Тёмный минималистичный стиль, как у персональных сайтов дизайнеров.">
+<meta name="description" content="Иван, веб-разработчик. Сайты, боты для Telegram и MAX, мини-аппы для Telegram. Примеры работ и контакты.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Иван — веб-разработчик: сайты, боты, мини-аппы">
+<meta property="og:description" content="Сайты, боты для Telegram и MAX, мини-аппы для Telegram. Примеры работ и контакты.">
+<!-- ЗАМЕНИТЕ ВАШ-ДОМЕН на адрес сайта, иначе картинка превью не покажется -->
+<meta property="og:image" content="https://ВАШ-ДОМЕН/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="viewer.css">
+<style>
+:root{--bg:#f6f6f3;--fg:#111112;--mut:#5f5f63;--line:#dcdcd7;--card:#ebebe6;--btn:#111112;--btnfg:#f6f6f3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#09090a;--fg:#f3f3f0;--mut:#9b9ba0;--line:#26262a;--card:#131315;--btn:#f3f3f0;--btnfg:#09090a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#09090a;--fg:#f3f3f0;--mut:#9b9ba0;--line:#26262a;--card:#131315;--btn:#f3f3f0;--btnfg:#09090a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+nav b{font-weight:600}
+nav div{display:flex;gap:24px}
+nav a{text-decoration:none;color:var(--mut);font-size:15px}
+nav a:hover{color:var(--fg)}
+.hero{padding:72px 0 72px;display:grid;grid-template-columns:1.3fr .8fr;gap:48px;align-items:center}
+.portrait{margin:0;position:relative;justify-self:end;width:100%;max-width:340px}
+.portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--line);border-radius:28px}
+.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:28px;background:var(--card)}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:600;margin:0 0 28px;max-width:14ch}
+.lead{font-size:clamp(18px,2.4vw,22px);color:var(--mut);max-width:34em;margin:0 0 36px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;background:var(--btn);color:var(--btnfg);text-decoration:none;font-weight:600;font-size:16px;border:1px solid var(--btn);cursor:pointer;font-family:inherit}
+.btn.o{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn{position:relative;transition:color .2s,border-color .2s}
+.btn{transition:box-shadow .35s ease,border-color .35s ease,background-color .35s ease}
+.btn:hover,.btn:focus-visible{border-color:var(--fg);background:color-mix(in srgb,var(--fg) 8%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--fg) 35%,transparent),0 0 22px color-mix(in srgb,var(--fg) 28%,transparent)}
+.btn:not(.o):hover,.btn:not(.o):focus-visible{background:var(--btn)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.025em;font-weight:600;margin:0 0 12px}
+.sub{color:var(--mut);margin:0 0 40px;max-width:36em}
+.work{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;padding:36px 0;border-top:1px solid var(--line)}
+.work:first-of-type{border-top:0;padding-top:0}
+.work:nth-of-type(even) .shot{order:2}
+.shot{display:block;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.shot img{display:block;width:100%;height:auto;transition:transform .35s ease}
+.shot{position:relative;cursor:zoom-in}
+.shot:hover img{transform:scale(1.03)}
+.shot::after{content:"Рассмотреть";position:absolute;right:10px;bottom:10px;padding:5px 12px;border-radius:999px;background:rgba(0,0,0,.65);color:#fff;font-size:13px}
+.live{display:flex;flex-direction:column;justify-content:center;min-height:260px;padding:32px;font-size:15px;color:var(--mut)}
+.live strong{font-size:26px;color:var(--fg);font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
+h3{font-size:26px;letter-spacing:-.02em;font-weight:600;margin:0 0 10px}
+.work p{margin:0 0 20px;color:var(--mut)}
+.tag{display:inline-block;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--mut);margin-bottom:16px}
+.svc{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc h3{font-size:22px;margin:0}
+.svc p{margin:0;color:var(--mut)}
+.price{display:block;margin-top:10px;color:var(--fg);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:8px}
+.steps div{padding-top:16px;border-top:1px solid var(--line)}
+.steps b{display:block;margin-bottom:6px;font-weight:600}
+.steps span{color:var(--mut);font-size:15px}
+.contact h2{font-size:clamp(34px,6vw,64px);line-height:1.05;margin-bottom:28px;max-width:14ch}
+.max{margin-top:20px;color:var(--mut);font-size:15px}
+.max b{color:var(--fg);font-weight:600}
+footer{padding:32px 0 48px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:760px){.work,.svc,.steps{grid-template-columns:1fr}.work:nth-of-type(even) .shot{order:0}.hero{padding:40px 0 48px;grid-template-columns:1fr;gap:36px}.portrait{order:-1;justify-self:start;max-width:230px}nav div{gap:16px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Иван</b><div><a href="#work">Работы</a><a href="#services">Услуги</a><a href="#contact">Контакты</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Привет, я Иван</h1>
+<p class="lead">Веб-разработчик. Делаю сайты, ботов для Telegram и MAX и мини-аппы для Telegram, которые помогают получать заявки. Вы видите результат ещё до запуска и можете всё поправить под себя.</p>
+<div class="row"><a class="btn" href="https://t.me/Ztrwpq">Написать в Telegram</a><a class="btn o" href="#work">Смотреть работы</a></div>
+</div>
+<figure class="portrait"><img src="img/portrait.webp" width="750" height="1000" alt="Иван, веб-разработчик"></figure>
+</header>
+
+<section id="work">
+<h2>Работы</h2>
+<p class="sub">Сайты под разные ниши: от услуг на дом до грузоперевозок и строительства.</p>
+
+<article class="work">
+<a class="shot" href="img/relax.webp"><img src="img/relax.webp" width="1200" height="869" alt="Сайт Relax on Demand: массаж на дому" loading="lazy" decoding="async"></a>
+<div><span class="tag">Услуги на дому</span><h3>Relax on Demand</h3><p>Массаж на дому. Прайс по программам и курсам, понятные преимущества и запись одним нажатием на телефоне.</p><a class="btn o" href="https://relax-on-demand.ru/">Открыть сайт</a></div>
+</article>
+
+<article class="work">
+<a class="shot" href="img/sibkargo.webp"><img src="img/sibkargo.webp" width="1200" height="847" alt="Сайт грузоперевозок СибКарго: главный экран" loading="lazy" decoding="async"></a>
+<div><span class="tag">Логистика</span><h3>СибКарго</h3><p>Сайт грузоперевозок: заметный оффер, цифры о компании, направления и кнопка расчёта перевозки.</p></div>
+</article>
+
+<article class="work">
+<a class="shot" href="img/monolit.webp"><img src="img/monolit.webp" width="1200" height="525" alt="Сайт строительной компании Монолит-Строй" loading="lazy" decoding="async"></a>
+<div><span class="tag">Строительство</span><h3>Монолит-Строй</h3><p>Корпоративный сайт строительной компании: услуги, объекты, технологии и заявка на расчёт.</p></div>
+</article>
+
+<article class="work">
+<a class="shot" href="img/ege.webp"><img src="img/ege.webp" width="1200" height="543" alt="Сайт курсов подготовки к ЕГЭ и ОГЭ" loading="lazy" decoding="async"></a>
+<div><span class="tag">Образование</span><h3>Подготовка к ЕГЭ и ОГЭ</h3><p>Сайт курсов с понятной подачей и формой бесплатной консультации прямо на первом экране.</p></div>
+</article>
+</section>
+
+<section id="services">
+<h2>Чем могу помочь</h2>
+<p class="sub">Беру задачи целиком: от идеи до работающей страницы.</p>
+<div class="svc"><h3>Сайты и лендинги</h3><p>Визитки, сайты услуг и корпоративные сайты на вашем домене, с адаптацией под телефон и под поиск.<b class="price">от 2500 ₽</b></p></div>
+<div class="svc"><h3>Боты для Telegram и MAX</h3><p>Запись клиентов, приём заявок, ответы на частые вопросы и напоминания прямо в мессенджере.<b class="price">Договорная, от 1000 ₽ — зависит от сложности</b></p></div>
+<div class="svc"><h3>Мини-аппы для Telegram</h3><p>Каталог, запись, личный кабинет и оплата внутри Telegram, без установки приложений.<b class="price">Договорная, от 3000 ₽ — зависит от сложности</b></p></div>
+<div class="svc"><h3>Доработка и вёрстка</h3><p>Поправлю то, что сделано в конструкторе или нейросетью: сверстаю, исправлю, ускорю.<b class="price">Договорная, от 800 ₽</b></p></div>
+</section>
+
+<section>
+<h2>Как работаем</h2>
+<div class="steps">
+<div><b>1. Обсуждаем задачу</b><span>Что нужно бизнесу, кто клиенты, какие сроки.</span></div>
+<div><b>2. Показываю результат</b><span>Первую версию вы видите быстро и сразу даёте правки.</span></div>
+<div><b>3. Запускаем</b><span>Подключаю домен, проверяю на телефонах и передаю доступы.</span></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Есть задача? Напишите</h2>
+<div class="row">
+<a class="btn" href="https://t.me/Ztrwpq">Telegram</a>
+<a class="btn o" href="https://wa.me/79138767700?s=t">WhatsApp</a>
+<button class="btn o" id="max" type="button">MAX: скопировать номер</button>
+</div>
+<p class="max">Номер для MAX: <b>8 913 876-77-00</b></p>
+</section>
+</div>
+<footer><div class="wrap">Иван · веб-разработчик · сайты, боты, мини-аппы</div></footer>
+<script>
+document.getElementById('max').addEventListener('click',function(){
+var b=this,t='89138767700';
+function done(m){b.textContent=m;setTimeout(function(){b.textContent='MAX: скопировать номер'},2200)}
+try{navigator.clipboard.writeText(t).then(function(){done('Номер скопирован')},function(){done('8 913 876-77-00')})}catch(e){done('8 913 876-77-00')}
+});
+</script>
+<script src="viewer.js"></script>
+</body>
+</html>

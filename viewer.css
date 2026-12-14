@@ -1,0 +1,26 @@
+.pv{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#fff;overflow:hidden;outline:0}
+.pv::backdrop{background:transparent}
+.pv[open]{animation:pv-in .2s ease}
+@keyframes pv-in{from{opacity:0}}
+.pv-bg{position:absolute;inset:0;background:#000}
+.pv-stage{position:absolute;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.pv-img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;cursor:zoom-in;-webkit-user-drag:none;-webkit-touch-callout:none}
+.pv-img.z{cursor:grab}
+.pv-ui{position:absolute;left:0;right:0;z-index:1;pointer-events:none;transition:opacity .2s}
+.pv-ui>*{pointer-events:auto}
+.pv-top{top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 24px;background:linear-gradient(rgba(0,0,0,.7),transparent)}
+.pv-bottom{bottom:0;text-align:center;padding:28px 14px calc(12px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.pv button{border:0;background:rgba(40,40,40,.7);color:#fff;border-radius:999px;width:44px;height:44px;font:24px/1 system-ui,sans-serif;cursor:pointer}
+.pv button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.pv-cap{margin:0 0 10px;font-size:15px}
+.pv-cap a{margin-left:10px;color:#8ec5ff}
+.pv-thumbs{display:flex;justify-content:center;gap:6px}
+.pv .pv-thumbs button{width:52px;height:36px;border-radius:6px;padding:0;overflow:hidden;opacity:.45}
+.pv .pv-thumbs button[aria-current="true"]{opacity:1;outline:2px solid #fff}
+.pv-thumbs img{display:block;width:100%;height:100%;object-fit:cover}
+.pv .pv-nav{position:absolute;top:50%;margin-top:-22px;z-index:1}
+.pv-prev{left:14px}.pv-next{right:14px}
+.pv.bare .pv-ui,.pv.bare .pv-nav{opacity:0;visibility:hidden}
+@media (pointer:coarse){.pv .pv-nav{display:none}}
+@media (prefers-reduced-motion:reduce){.pv[open]{animation:none}.shot img{transition:none!important}}
+@media (pointer:fine){.pv-stage{bottom:104px}.pv-bottom{background:none;padding-top:6px}}
